@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi there, I'm Reeja Roy! 👋
 
-<!--
-**reeja-roy/reeja-roy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Graduate | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm **Reeja Roy**, an MCA graduate passionate about technology, software development, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+I enjoy exploring new technologies, developing applications, solving problems, and improving my technical skills.
+
+### 🚀 About Me
+
+- 🎓 MCA Graduate
+- 💻 Interested in Software Development and Technology
+- 🌱 Always learning and exploring new technologies
+- 🔍 Passionate about problem-solving
+- 🤝 Open to collaboration and learning opportunities
+
+### 🛠️ Technologies & Tools
+
+*Add your technical skills here.*
+
+<!-- Example:
+- Programming: Python, Java, JavaScript
+- Frontend: HTML, CSS, React
+- Backend: Node.js, Express
+- Database: MySQL, MongoDB
+- Tools: Git, GitHub, VS Code
 -->
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=reeja-roy&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=reeja-roy&layout=compact&theme=tokyonight)
+
+### 📫 Connect With Me
+
+- **GitHub:** [@reeja-roy](https://github.com/reeja-roy)
+- **Email:** [reejaj143@gmail.com](mailto:reejaj143@gmail.com)
+
+---
+
+⭐ *"Learning never stops. Every line of code is a step forward!"*
