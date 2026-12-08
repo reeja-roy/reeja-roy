@@ -1,38 +1,23 @@
-# Hi there, I'm Reeja Roy! 👋
 
-### MCA Graduate | Aspiring Software Developer
+# Hi, I'm Reeja Roy! 👋
 
-Welcome to my GitHub profile! I'm **Reeja Roy**, an MCA graduate passionate about technology, software development, and continuous learning.
+### Full Stack Developer | MCA Graduate
 
-I enjoy exploring new technologies, developing applications, solving problems, and improving my technical skills.
+I'm a software developer passionate about building web applications and exploring new technologies. I enjoy solving problems, learning continuously, and turning ideas into practical solutions.
 
-### 🚀 About Me
+### 🛠️ Tech Stack
 
-- 🎓 MCA Graduate
-- 💻 Interested in Software Development and Technology
-- 🌱 Always learning and exploring new technologies
-- 🔍 Passionate about problem-solving
-- 🤝 Open to collaboration and learning opportunities
-
-### 🛠️ Technologies & Tools
-
-*Add your technical skills here.*
-
-<!-- Example:
-- Programming: Python, Java, JavaScript
-- Frontend: HTML, CSS, React
-- Backend: Node.js, Express
-- Database: MySQL, MongoDB
-- Tools: Git, GitHub, VS Code
--->
-
-
+- **Languages:** JavaScript, Python, C
+- **Frontend:** React.js, Redux, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, MySQL, PostgreSQL
+- **Tools:** Git, GitHub, Postman, Figma
 
 ### 📫 Connect With Me
 
-- **GitHub:** [@reeja-roy](https://github.com/reeja-roy)
+- **GitHub:** [reeja-roy](https://github.com/reeja-roy)
 - **Email:** [reejaj143@gmail.com](mailto:reejaj143@gmail.com)
 
 ---
 
-⭐ *"Learning never stops. Every line of code is a step forward!"*
+*Always learning, building, and growing.* 🚀
