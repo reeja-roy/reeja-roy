@@ -7,8 +7,8 @@ I'm a software developer passionate about building web applications and explorin
 
 ### 🛠️ Tech Stack
 
-- **Languages:** JavaScript, Python, C
-- **Frontend:** React.js, Redux, HTML, CSS, Tailwind CSS
+- **Languages:** JavaScript, Typescript , Python, C 
+- **Frontend:** React.js, Redux, Tailwind CSS
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB, MySQL, PostgreSQL
 - **Tools:** Git, GitHub, Postman, Figma
