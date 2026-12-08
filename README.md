@@ -26,11 +26,7 @@ I enjoy exploring new technologies, developing applications, solving problems, a
 - Tools: Git, GitHub, VS Code
 -->
 
-### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=reeja-roy&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=reeja-roy&layout=compact&theme=tokyonight)
 
 ### 📫 Connect With Me
 
